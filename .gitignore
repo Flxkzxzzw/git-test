@@ -1,0 +1,5 @@
+# Windows enironment
+.env
+
+#Complied class files
+.class
